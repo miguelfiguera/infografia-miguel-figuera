@@ -6,8 +6,8 @@
     --bg-secondary: #12121a;
     --bg-tertiary: #1a1a25;
     --text-primary: #ffffff;
-    --text-secondary: #a0a0b0;
-    --text-muted: #6a6a7a;
+    --text-secondary: #d0d0e0;
+    --text-muted: #9a9ab0;
     --accent-cyan: #00d4ff;
     --accent-blue: #4a90ff;
     --accent-purple: #a855f7;
@@ -270,25 +270,33 @@ body {
 .subtitle {
     font-family: var(--font-body);
     font-size: clamp(1.2rem, 3vw, 1.8rem);
-    font-weight: 400;
-    color: var(--text-secondary);
+    font-weight: 500;
+    color: #e8e8f0;
     margin-bottom: 40px;
     letter-spacing: 2px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
 }
 
 .hero-info {
     margin-bottom: 60px;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    display: inline-block;
 }
 
 .hero-info p {
     margin: 8px 0;
-    color: var(--text-muted);
-    font-size: 1rem;
+    color: #c8c8d8;
+    font-size: 1.1rem;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
 }
 
 .institution {
     font-weight: 600;
     color: var(--accent-cyan) !important;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
 }
 
 .scroll-hint {
@@ -300,10 +308,12 @@ body {
 }
 
 .scroll-hint span {
-    font-size: 0.9rem;
-    color: var(--text-muted);
+    font-size: 0.95rem;
+    color: #b8b8c8;
     text-transform: uppercase;
     letter-spacing: 3px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+    font-weight: 500;
 }
 
 .mouse {
@@ -386,14 +396,15 @@ body {
 }
 
 .article-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(10, 10, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 16px;
     padding: 30px;
     position: relative;
     overflow: hidden;
     transition: var(--transition-smooth);
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .article-card:hover {
@@ -452,11 +463,12 @@ body {
    CAJA DE REQUISITOS
    ========================================== */
 .requirements-box {
-    background: rgba(0, 212, 255, 0.05);
-    border: 1px solid rgba(0, 212, 255, 0.2);
+    background: rgba(0, 30, 40, 0.9);
+    border: 1px solid rgba(0, 212, 255, 0.4);
     border-radius: 16px;
     padding: 30px 40px;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .requirements-box h4 {
@@ -498,13 +510,15 @@ body {
 }
 
 .ethics-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(10, 10, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 16px;
     padding: 35px;
     position: relative;
     overflow: hidden;
     transition: var(--transition-smooth);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .ethics-card:hover {
@@ -536,15 +550,16 @@ body {
 
 .ethics-card h3 {
     font-size: 1rem;
-    color: var(--text-secondary);
+    color: #d8d8e8;
     font-weight: 500;
     margin-bottom: 5px;
 }
 
 .ethics-card .year {
-    font-size: 0.9rem;
-    color: var(--text-muted);
+    font-size: 0.95rem;
+    color: #a8a8c0;
     margin-bottom: 20px;
+    font-weight: 500;
 }
 
 .ethics-card blockquote {
@@ -583,11 +598,13 @@ body {
    SECCIÓN DILEMA
    ========================================== */
 .dilemma-section {
-    background: linear-gradient(135deg, rgba(255, 71, 87, 0.1) 0%, rgba(255, 107, 107, 0.05) 100%);
-    border: 1px solid rgba(255, 71, 87, 0.3);
+    background: linear-gradient(135deg, rgba(60, 20, 30, 0.95) 0%, rgba(40, 15, 25, 0.9) 100%);
+    border: 1px solid rgba(255, 71, 87, 0.5);
     border-radius: 16px;
     padding: 40px;
     text-align: center;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .warning-icon {
@@ -687,11 +704,13 @@ body {
 }
 
 .timeline-content {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(10, 10, 20, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 12px;
     padding: 25px;
     transition: var(--transition-smooth);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .timeline-content:hover {
@@ -733,11 +752,13 @@ body {
 }
 
 .concern-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(10, 10, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 12px;
     padding: 25px;
     transition: var(--transition-smooth);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .concern-card:hover {
@@ -746,8 +767,8 @@ body {
 }
 
 .concern-card.highlight {
-    background: linear-gradient(135deg, rgba(255, 71, 87, 0.1) 0%, rgba(255, 71, 87, 0.05) 100%);
-    border-color: rgba(255, 71, 87, 0.3);
+    background: linear-gradient(135deg, rgba(60, 20, 30, 0.95) 0%, rgba(40, 15, 25, 0.9) 100%);
+    border-color: rgba(255, 71, 87, 0.5);
 }
 
 .org-badge {
@@ -807,14 +828,16 @@ body {
 }
 
 .rec-item {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(10, 10, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 12px;
     padding: 25px;
     display: flex;
     align-items: flex-start;
     gap: 15px;
     transition: var(--transition-smooth);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .rec-item:hover {
@@ -842,10 +865,12 @@ body {
 .final-message {
     text-align: center;
     padding: 40px;
-    background: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
-    border: 1px solid rgba(0, 212, 255, 0.2);
+    background: linear-gradient(135deg, rgba(0, 40, 50, 0.95) 0%, rgba(30, 20, 50, 0.9) 100%);
+    border: 1px solid rgba(0, 212, 255, 0.4);
     border-radius: 16px;
     margin-bottom: 60px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 .final-message p {
