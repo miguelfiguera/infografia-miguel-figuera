@@ -1060,3 +1060,558 @@ strong {
 ::-webkit-scrollbar-thumb:hover {
     background: var(--accent-cyan);
 }
+
+/* ==========================================
+   LINK EN TARJETAS (FUENTE)
+   ========================================== */
+.card-source-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: var(--transition-smooth);
+    opacity: 0.8;
+}
+
+.card-source-link:hover {
+    opacity: 1;
+    text-shadow: 0 0 10px var(--accent-cyan);
+}
+
+/* ==========================================
+   SECCIÓN ÉTICA — INTRO Y PAÍS
+   ========================================== */
+.ethics-intro {
+    margin-bottom: 35px;
+    padding: 20px 25px;
+    background: rgba(255, 255, 255, 0.04);
+    border-left: 3px solid var(--accent-purple);
+    border-radius: 0 8px 8px 0;
+}
+
+.ethics-intro p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.ethics-country {
+    display: inline-block;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* ==========================================
+   NUEVOS COLORES POR INSTITUCIÓN
+   ========================================== */
+.ethics-card.bcs {
+    border-top: 3px solid #c8102e;
+}
+
+.ethics-card.gi {
+    border-top: 3px solid #dd0000;
+}
+
+.ethics-card.cips {
+    border-top: 3px solid #ff0000;
+}
+
+.ethics-card.acs {
+    border-top: 3px solid #00843d;
+}
+
+.ethics-card.ipsj {
+    border-top: 3px solid #bc002d;
+}
+
+/* ==========================================
+   CITA DE ASIMOV
+   ========================================== */
+.asimov-quote {
+    margin-top: 30px;
+    padding: 25px 30px;
+    background: rgba(0, 0, 0, 0.3);
+    border-left: 4px solid #f4c542;
+    border-radius: 0 12px 12px 0;
+    text-align: left;
+}
+
+.asimov-quote blockquote {
+    font-size: 1.15rem;
+    font-style: italic;
+    color: #f4e8a0;
+    line-height: 1.7;
+    margin-bottom: 8px;
+    border: none;
+    padding: 0;
+}
+
+.asimov-quote cite {
+    font-size: 0.9rem;
+    color: #a89060;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   OVERLAY VERDE (CIV)
+   ========================================== */
+.overlay-green {
+    background: linear-gradient(
+        180deg,
+        rgba(5, 25, 15, 0.92) 0%,
+        rgba(10, 50, 25, 0.75) 50%,
+        rgba(5, 25, 15, 0.92) 100%
+    );
+}
+
+/* ==========================================
+   SECCIÓN CIV
+   ========================================== */
+.civ-source-banner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0, 255, 136, 0.06);
+    border: 1px solid rgba(0, 255, 136, 0.25);
+    border-radius: 10px;
+    padding: 14px 20px;
+    margin-bottom: 40px;
+    font-size: 0.95rem;
+}
+
+.civ-source-banner svg {
+    stroke: var(--accent-green);
+    flex-shrink: 0;
+}
+
+.civ-source-banner span {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.civ-source-banner a {
+    color: var(--accent-green);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.civ-source-banner a:hover {
+    text-shadow: 0 0 10px var(--accent-green);
+}
+
+.civ-card .card-icon.civ-icon {
+    background: linear-gradient(135deg, #00ff88, #00b854);
+}
+
+/* ==========================================
+   CIV GRID — 6 TARJETAS
+   ========================================== */
+.civ-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* ==========================================
+   TOOLTIP OVERLAY EN TARJETAS CIV
+   ========================================== */
+.card-tooltip {
+    position: absolute;
+    inset: 0;
+    background: rgba(2, 14, 10, 0.97);
+    border-radius: 16px;
+    padding: 22px 20px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    border: 1px solid rgba(0, 255, 136, 0.35);
+    backdrop-filter: blur(8px);
+    z-index: 10;
+}
+
+.article-card:hover .card-tooltip {
+    opacity: 1;
+}
+
+.tooltip-label {
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent-green);
+    border-bottom: 1px solid rgba(0, 255, 136, 0.2);
+    padding-bottom: 8px;
+}
+
+.card-tooltip p {
+    font-size: 0.88rem;
+    color: #c8e8d8;
+    line-height: 1.65;
+    font-style: italic;
+}
+
+.tooltip-relevance {
+    font-size: 0.8rem;
+    color: #f4c542;
+    line-height: 1.55;
+    padding-top: 8px;
+    border-top: 1px solid rgba(244, 197, 66, 0.2);
+}
+
+/* ==========================================
+   COMPARATIVA CIV VS INTERNACIONAL
+   ========================================== */
+.civ-comparison {
+    margin-top: 50px;
+    background: rgba(10, 10, 20, 0.85);
+    border: 1px solid rgba(0, 255, 136, 0.2);
+    border-radius: 16px;
+    padding: 35px;
+    backdrop-filter: blur(15px);
+}
+
+.civ-comparison h4 {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    color: var(--accent-green);
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.civ-compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.compare-col {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.compare-header {
+    padding: 12px 20px;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.civ-header {
+    background: rgba(0, 255, 136, 0.12);
+    color: var(--accent-green);
+}
+
+.intl-header {
+    background: rgba(0, 212, 255, 0.12);
+    color: var(--accent-cyan);
+}
+
+.compare-list {
+    list-style: none;
+    padding: 15px 20px;
+}
+
+.compare-list li {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-left: 15px;
+    position: relative;
+}
+
+.compare-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent-cyan);
+    font-size: 0.8rem;
+}
+
+.compare-list li:last-child {
+    border-bottom: none;
+}
+
+.compare-note {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+    line-height: 1.7;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+}
+
+/* ==========================================
+   TIMELINE CON LINKS
+   ========================================== */
+.timeline-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.timeline-link:hover .timeline-content {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--accent-cyan);
+}
+
+.timeline-source {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.timeline-link:hover .timeline-source {
+    opacity: 1;
+}
+
+/* ==========================================
+   COMPARATIVA REGULACIÓN VS CONTROL
+   ========================================== */
+.comparison-section {
+    margin: 50px 0;
+    background: rgba(10, 10, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 35px;
+    backdrop-filter: blur(15px);
+}
+
+.comparison-title {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    margin-bottom: 30px;
+    text-align: center;
+    background: var(--gradient-cyber);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ==========================================
+   COMPARATIVA 5 PAÍSES
+   ========================================== */
+.country-comparison-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.country-card {
+    flex: 0 0 calc(33.333% - 14px);
+    min-width: 260px;
+    max-width: 420px;
+    background: rgba(10, 10, 20, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: var(--transition-smooth);
+    backdrop-filter: blur(12px);
+}
+
+.country-card:hover {
+    border-color: rgba(0, 212, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+.country-card.vzla-card {
+    background: linear-gradient(135deg, rgba(50, 15, 20, 0.95) 0%, rgba(35, 10, 15, 0.9) 100%);
+    border-color: rgba(255, 71, 87, 0.45);
+}
+
+.country-card.vzla-card:hover {
+    border-color: rgba(255, 71, 87, 0.8);
+}
+
+.country-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.country-flag {
+    font-size: 2.4rem;
+    line-height: 1;
+}
+
+.country-name {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.objective-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.obj-regulatory {
+    background: rgba(0, 255, 136, 0.13);
+    color: var(--accent-green);
+}
+
+.obj-control {
+    background: rgba(255, 71, 87, 0.18);
+    color: var(--accent-red);
+}
+
+.country-law {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.country-law a {
+    font-size: 0.85rem;
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.5;
+    transition: opacity 0.3s ease;
+    opacity: 0.85;
+}
+
+.country-law a:hover {
+    opacity: 1;
+}
+
+.vzla-card .country-law a {
+    color: #ff8a95;
+}
+
+.country-points {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.country-points li {
+    font-size: 0.87rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    padding: 6px 0 6px 14px;
+    position: relative;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.country-points li:last-child {
+    border-bottom: none;
+}
+
+.country-points li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--accent-cyan);
+    font-size: 0.7rem;
+}
+
+.vzla-card .country-points li::before {
+    color: var(--accent-red);
+}
+
+.country-points li a {
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.78rem;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.country-points li a:hover {
+    opacity: 1;
+}
+
+.budapest-badge {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.budapest-yes {
+    color: var(--accent-green);
+    background: rgba(0, 255, 136, 0.08);
+    border: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+.budapest-no {
+    color: var(--accent-red);
+    background: rgba(255, 71, 87, 0.1);
+    border: 1px solid rgba(255, 71, 87, 0.25);
+}
+
+/* ==========================================
+   RESPONSIVE NUEVOS ELEMENTOS
+   ========================================== */
+@media (max-width: 900px) {
+    .country-card {
+        flex: 0 0 calc(50% - 10px);
+    }
+}
+
+@media (max-width: 900px) {
+    .civ-compare-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .ethics-container {
+        grid-template-columns: 1fr;
+    }
+
+    .civ-source-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .asimov-quote {
+        padding: 20px;
+    }
+
+    .civ-comparison,
+    .comparison-section {
+        padding: 20px;
+    }
+
+    .country-card {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
